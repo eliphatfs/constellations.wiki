@@ -234,7 +234,7 @@ spec:
 The current storage is backed by WEKA, and can support high-performance small-file IO.
 See the example GPU pod for mounting the storage.
 
-### Data Transfer.
+### Data Transfer
 
 The storage is exposed to the web via a S3 interface.
 (The S3 interface is to replace the data transfer service on the old clusters.)
@@ -270,7 +270,7 @@ It is recommended to keep the file chunks fewer than 1000 for the best performan
 rclone can also run as a remote rsync. `rclone  --ca-cert weka.crt sync local-directory-or-file endpointname:/taurusd/your/target/directory -P`.
 
 **weka.crt**
-`weka.crt` can be downloaded from this repository. For `aws`, it needs to be specified as `--ca-bundle weka.crt`.
+`weka.crt` can be downloaded from this repository [here](https://github.com/eliphatfs/constellations/blob/main/weka.crt). For `aws`, it needs to be specified as `--ca-bundle weka.crt`.
 
 **Do not create other buckets. The files will not be available on the FS and may be deleted at any time.**
 
