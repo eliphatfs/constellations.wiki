@@ -1,1 +1,1 @@
-Welcome to the clusters wiki!
+Welcome to the clusters wiki! Navigate with the pages menu.
