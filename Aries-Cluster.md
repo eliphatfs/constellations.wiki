@@ -1,5 +1,3 @@
-# Aries Cluster
-
 Aries is composed of 8 compute nodes each with 8xH100 GPU cards and 1 coordination node without GPU.
 
 ## Access
