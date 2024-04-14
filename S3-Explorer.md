@@ -15,4 +15,4 @@ After setting these up, run `python s3_explorer.py <bucket-name>` and navigate t
 + Super fast pagination with super large directories.
 + Filtering in directory with prefixes.
 + Multi-threaded reverse proxy. You can easily view HTML contents that refer relative paths without the need to make buckets public.
-+ Create temporary share links for files with one-click that authorizes downloading files.
++ Create temporary share links for files with one-click that authorizes downloading files. The default expiration time is 600 seconds (10 minutes). You can change this by changing the `exp=600` parameter in the `/share` URL (not the returned URL).
