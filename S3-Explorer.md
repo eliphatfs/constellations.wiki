@@ -14,6 +14,8 @@ The script reads `AWS_ENDPOINT_URL`, `AWS_ACCESS_KEY_ID` and `AWS_SECRET_ACCESS_
 
 After setting these up, run `python s3_explorer.py <bucket-name>` and navigate to [http://127.0.0.1:9092](http://127.0.0.1:9092).
 
+If you need to specify a custom ca bundle (e.g., `weka.crt`), set with the `AWS_CA_BUNDLE` environment.
+
 ## Features
 
 + Super fast pagination with super large directories.
