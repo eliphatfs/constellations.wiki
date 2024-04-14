@@ -4,6 +4,10 @@ To make S3 more convenient (`rclone` is known to have big issues with big direct
 
 ## Usage
 
+Install requirements:
+
+`pip install boto3`
+
 The code is shipped in a single file [here](https://github.com/eliphatfs/constellations/blob/main/s3_explorer.py). Download the script.
 
 The script reads `AWS_ENDPOINT_URL`, `AWS_ACCESS_KEY_ID` and `AWS_SECRET_ACCESS_KEY` from the environment.
