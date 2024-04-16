@@ -1,3 +1,5 @@
+# Aries Cluster
+
 Aries is composed of 8 compute nodes each with 8xH100 GPU cards and 1 coordination node without GPU.
 
 ## Access
@@ -25,6 +27,7 @@ The filter supports matching in the ID, name and user columns.
 
 `logs <container>` retrieves the logs of a job. `<container>` can either be a prefix of ID that can uniquely determine the container,
 or the name of the container. You can find the ID in `ps`. Use `-o <file>` to write the output to a file. Only the last 8MB worth of logs are returned.
+You can use `-f` to follow the logs instead of printing one-time.
 (Known issue: the command does not handle console control characters correctly, so printing to screen may cause the display to be truncated.)
 
 `stop <container>` stops a running container.
