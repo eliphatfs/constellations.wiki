@@ -250,9 +250,12 @@ Run `rclone config` and add a new backend.
 Storage: Amazon S3 Compliant Storage Providers (enter `s3`) <br/>
 S3 provider: Other <br/>
 Access key: You will get your access key and secret from the cluster admin. <br/>
-Endpoint: https://taurus-s3.skis.ltd:9033 or https://hblink-taurus-s3.nrp-nautilus.io (The [[HBLink|HBLink]] endpoint is in general faster, but is experimental now.)
+Endpoint (Direct): https://taurus-s3.skis.ltd:9033 or
+Endpoint (HBLink): https://hblink-taurus-s3.nrp-nautilus.io
 
-`endpointname` below is the name you assigned to this backend during config. **You need to add --ca-cert weka.crt for the first endpoint but not the HBLink endpoint**.
+The [[HBLink|HBLink]] endpoint should be in general faster, but is experimental now.
+
+`endpointname` below is the name you assigned to this backend during config. **You need to add --ca-cert weka.crt for the Direct endpoint but not the HBLink endpoint**.
 
 **Copy:** `rclone --ca-cert weka.crt copy /local/file/or/directory endpointname:/taurusd/remote/dir -P`.
 
