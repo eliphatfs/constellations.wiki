@@ -250,7 +250,9 @@ Run `rclone config` and add a new backend.
 Storage: Amazon S3 Compliant Storage Providers (enter `s3`) <br/>
 S3 provider: Other <br/>
 Access key: You will get your access key and secret from the cluster admin. <br/>
-Endpoint: https://taurus-s3.skis.ltd:9033
+Endpoint: https://taurus-s3.skis.ltd:9033 or https://hblink-taurus-s3.nrp-nautilus.io
+
+`endpointname` below is the name you assigned to this backend during config. **You need to add --ca-cert weka.crt for the first endpoint but not the HBLink endpoint**.
 
 **Copy:** `rclone --ca-cert weka.crt copy /local/file/or/directory endpointname:/taurusd/remote/dir -P`.
 
@@ -269,8 +271,8 @@ It is recommended to keep the file chunks fewer than 1000 for the best performan
 **Sync:**
 rclone can also run as a remote rsync. `rclone  --ca-cert weka.crt sync local-directory-or-file endpointname:/taurusd/your/target/directory -P`.
 
-**weka.crt**
-`weka.crt` can be downloaded from this repository [here](https://github.com/eliphatfs/constellations/blob/main/weka.crt). For `aws`, it needs to be specified as `--ca-bundle weka.crt`.
+**weka.crt:**
+`weka.crt` can be downloaded from this repository [here](https://github.com/eliphatfs/constellations/blob/main/weka.crt). For `aws`, it needs to be specified as `--ca-bundle weka.crt`. **You only need to specify weka.crt for the first endpoint but not the HBLink endpoint**.
 
 **Do not create other buckets. The files will not be available on the FS and may be deleted at any time.**
 
