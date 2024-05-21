@@ -192,7 +192,7 @@ You have three options:
 
 2. For transferring data to Aries, you may use the data transfer service. The client binary is available in the MatterMost channel. Note that **the binary contains the certificate to use the service, so keep it secret and do not expose it to the public Internet**. Authorized storage like Nautilus storage and non-public-read S3 is acceptable. `./data-transfer-aries put xxx/yyy/zzz` will lead to the file being uploaded and put at `/ariesdv0/xxx/yyy/zzz`. If you want to change directory name when uploading, use symlinks locally. Before running the `put` command, you need to run `./data-transfer-aries update-registry`. The registry meta is stored in a file in the working directory, so do not execute data transfer binary to other locations (GCP previously) to avoid interference.
 
-3. For transferring data from Aries, you may use the aries-dav server. Visit https://hblink-aries-dav.nrp-nautilus.io/ariesdv0/ or https://aries-dav.skis.ltd/ariesdv0/ and input the WEKA S3 key and secret as username and password. (The [[HBLink|HBLink]] endpoint is in general faster, but is experimental now.)
+3. For transferring data from Aries, you may use the aries-dav server. Via HBLink: https://hblink-aries-dav.nrp-nautilus.io/ariesdv0/ or Direct connect: https://aries-dav.skis.ltd/ariesdv0/ and input the WEKA S3 key and secret as username and password. The [[HBLink|HBLink]] endpoint is in general faster, but is experimental now.
 
 ### Other Issues
 
