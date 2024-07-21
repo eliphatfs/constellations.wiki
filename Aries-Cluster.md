@@ -178,7 +178,7 @@ In conclusion, either host authorized services or listen on `127.0.0.1` instead 
 
 ## Persistent Storage
 
-All storage in container jobs are ephemeral (wiped at exit of program) except for `/ariesdv0`. The storage sums up to `90TB`, but note that it is shared with ephemeral storage on each node, so keep ephemeral storage usage low.
+All storage in container jobs are ephemeral (wiped at exit of program) except for `/ariesdv0`. The storage sums up to `270TB`, but note that it is shared with ephemeral storage on each node, so keep ephemeral storage usage low.
 
 Please do not store your code or libraries with many small files inside the persistent storage. This will break metadata performance.
 
